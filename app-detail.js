@@ -10,8 +10,8 @@
     const terms = app.storeTerms ? `<p class="download-terms">${escape(app.storeTerms)}</p>` : "";
     const buttons = [
       app.storeUrl ? link(app.storeLabel, app.storeUrl, "button primary") : "",
-      link(app.downloadLabel, app.downloadUrl, app.storeUrl ? "button secondary" : "button primary"),
-      app.itchUrl ? link(app.itchLabel || "Get it on itch.io", app.itchUrl, "button secondary") : ""
+      !app.storeUrl ? link(app.downloadLabel, app.downloadUrl, "button primary") : "",
+      !app.storeUrl && app.itchUrl ? link(app.itchLabel || "Get it on itch.io", app.itchUrl, "button secondary") : ""
     ].join("");
     const guides = app.guides || [];
     const dimensions = Number.isInteger(app.imageWidth) && Number.isInteger(app.imageHeight) && app.imageWidth > 0 && app.imageHeight > 0

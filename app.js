@@ -92,8 +92,8 @@
         actions.appendChild(makeButton("Microsoft Store", app.storeUrl, "button primary"));
       }
       actions.appendChild(makeButton("View app", app.pageUrl, app.storeUrl ? "button secondary" : "button primary", false));
-      actions.appendChild(makeButton(app.shortDownloadLabel || "Download", app.downloadUrl, "button secondary"));
-      if (app.itchUrl) {
+      if (!app.storeUrl) actions.appendChild(makeButton(app.shortDownloadLabel || "Download", app.downloadUrl, "button secondary"));
+      if (!app.storeUrl && app.itchUrl) {
         actions.appendChild(makeButton(app.itchLabel || "Get it on itch.io", app.itchUrl, "button secondary"));
       }
 

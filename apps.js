@@ -26,16 +26,16 @@ window.PILOT_LIGHT_APPS = [
       "1080p, 2K and 4K preferences",
       "Favorites, dislikes, history and quick apply",
       "System-tray controls and optional Start with Windows",
-      "Optional GitHub update notifications in the portable edition"
+      "Installation and updates through Microsoft Store"
     ],
     installSteps: [
-      "Choose Microsoft Store for the 7-day trial and $1.99 USD one-time purchase, or download the free portable EXE.",
-      "Install and open the Store edition, or open the portable EXE. The direct download is unsigned and Windows may show an unknown-publisher or reputation warning.",
+      "Open the Microsoft Store listing and choose the 7-day free trial or $1.99 USD one-time purchase.",
+      "Install Wallpaper Pilot through Microsoft Store, then open it from the Start menu.",
       "Choose the top-level folder that holds your wallpapers and include subfolders if needed.",
       "Set your rotation preferences, then leave the app open or minimize it to the system tray."
     ],
     goodToKnow: [
-      "The Microsoft Store edition offers a 7-day free trial, then a $1.99 USD one-time purchase. There is no subscription. The portable edition remains free.",
+      "The Microsoft Store edition offers a 7-day free trial, then a $1.99 USD one-time purchase. There is no subscription.",
       "Wallpaper Pilot runs locally and does not upload your image library or require a Pilot Light Apps account. Microsoft Store handles the Store edition installation and license.",
       "It asks Windows to apply one wallpaper; version 1.0.1 does not choose a different image or folder for each monitor.",
       "Uninstall can preserve or remove Wallpaper Pilot's saved data and never deletes your original wallpaper files."
@@ -64,16 +64,11 @@ window.PILOT_LIGHT_APPS = [
     storeUrl: "https://apps.microsoft.com/detail/9NBKPH45G9RM",
     storeLabel: "Get it from Microsoft Store",
     storeTerms: "Microsoft Store: 7-day free trial, then $1.99 USD once. No subscription.",
-    downloadLabel: "Free portable download",
-    shortDownloadLabel: "Free portable download",
-    downloadUrl: "https://github.com/pilotlightapps/Pilot-Light-Apps/releases/download/v1.0.1/Wallpaper-Pilot.exe",
-    itchLabel: "Get it on itch.io",
-    itchUrl: "https://echoofhumanity50.itch.io/wallpaper-pilot",
     downloadNotice: {
-      title: "About the free portable download",
-      text: "The free portable EXE is unsigned, so Windows may show an unknown-publisher or reputation warning. This notice applies to the direct download; the Store edition installs through Microsoft Store. Use the official links on this page for either edition.",
-      detailsLabel: "View release details and SHA-256 fingerprint",
-      detailsUrl: "https://github.com/pilotlightapps/Pilot-Light-Apps/releases/tag/v1.0.1"
+      title: "Download through Microsoft Store",
+      text: "Microsoft Store handles installation, updates, the 7-day free trial, and the $1.99 USD one-time purchase. No subscription is required.",
+      detailsLabel: "Get installation help",
+      detailsUrl: "https://pilotlightapps.com/support.html"
     }
   },
   {

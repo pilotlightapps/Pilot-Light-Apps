@@ -79,3 +79,7 @@ URL when the bytes change so an old checksum never describes a newer file.
 ## Product-page publishing check
 
 After updating `apps.js` or `app-detail.js`, run `node scripts/build-product-pages.cjs`, then `node scripts/build-product-pages.cjs --check`. Commit all generated product HTML with the shared data. Every app screenshot needs its real `imageWidth` and `imageHeight` in `apps.js` so the browser reserves its space before loading. Review the pages at desktop and phone widths before publication.
+
+## November 30, 2026 — Microsoft Store download routing
+
+Website download buttons use Microsoft Store once each app is certified and publicly available there. Wallpaper Pilot now uses this route with a 7-day free trial, then USD1.99 once. Other apps retain their working direct downloads until their Store release is live. Historical GitHub assets remain unchanged.
