@@ -141,10 +141,10 @@ window.PILOT_LIGHT_APPS = [
     slug: "picture-pilot",
     pageUrl: "picture-pilot.html",
     name: "Picture Pilot Sorter",
-    status: "Public test — not final",
-    statusTone: "testing",
+    status: "Available",
+    statusTone: "stable",
     platform: "Windows desktop",
-    version: "0.5.0-beta.7",
+    version: "0.5.0",
     tagline: "Turn a large photo collection into useful, verified folders.",
     description: "Picture Pilot helps you review local photo collections, account for every physical file, inspect exact duplicates, create your own tags, revisit focused sorting passes, and build organized folders without changing the originals.",
     homeHighlights: ["Custom layered tags", "HEIC + common photos", "Full scan accounting"],
@@ -161,16 +161,16 @@ window.PILOT_LIGHT_APPS = [
       "Side-by-side exact duplicate review with a fresh SHA-256 confirmation",
       "New dated output folders with verified copies and one exported file per exact image per tag",
       "Local backup, restore, and guarded uninstall tools",
-      "Built-in public-test safety notice, tutorial, and feedback shortcut"
+      "Built-in safety guide, tutorial, and feedback shortcut"
     ],
     installSteps: [
-      "Download PicturePilotSorter-Windows-0.5.0-beta.7.zip.",
+      "Download PicturePilotSorter-Windows-0.5.0.zip.",
       "Choose Extract All.",
-      "Run Picture Pilot Testing.exe once from the extracted folder. The first launch can take up to a minute while Windows scans and unpacks the portable app.",
-      "Follow the first-run guide, then choose a copied or non-critical photo folder for this test."
+      "Run Picture Pilot Sorter.exe once from the extracted folder. The first launch can take up to a minute while Windows scans and unpacks the portable app.",
+      "Follow the first-run guide, then choose a copied or non-critical photo folder to learn the workflow."
     ],
     goodToKnow: [
-      "This is a public test build. Back up irreplaceable photos first and begin with a copied or non-critical folder.",
+      "Back up irreplaceable photos first and begin with a copied or non-critical folder.",
       "Do not delete original photos after building folders until you have independently checked the Scan report and completed output.",
       "Picture Pilot stores settings and sorting history locally under your Windows Local AppData folder.",
       "Original photos are read but never moved, renamed, edited, overwritten, or deleted.",
@@ -207,15 +207,15 @@ window.PILOT_LIGHT_APPS = [
     image: "assets/picture-pilot-screenshot.jpg",
     imageWidth: 2946,
     imageHeight: 1907,
-    imageAlt: "Picture Pilot Sorter public-test window with folder controls, sorting passes, photo workspace, custom tags, Smart Groups, and verified folder building",
-    downloadLabel: "Download Picture Pilot public test",
-    shortDownloadLabel: "Download public test",
-    downloadUrl: "https://github.com/pilotlightapps/Pilot-Light-Apps/releases/download/picture-pilot-sorter-v0.5.0-beta.7-public-test/PicturePilotSorter-Windows-0.5.0-beta.7.zip",
+    imageAlt: "Picture Pilot Sorter window with folder controls, sorting passes, photo workspace, custom tags, Smart Groups, and verified folder building",
+    downloadLabel: "Download Picture Pilot Sorter",
+    shortDownloadLabel: "Download 0.5.0",
+    downloadUrl: "https://github.com/pilotlightapps/Pilot-Light-Apps/releases/download/picture-pilot-sorter-v0.5.0/PicturePilotSorter-Windows-0.5.0.zip",
     downloadNotice: {
-      title: "Public test, backup, and unsigned-app notice",
-      text: "Picture Pilot 0.5.0-beta.7 is a public test build, not a finished release. Back up irreplaceable photos and begin with a copied or non-critical folder. Do not delete originals until you have independently checked the Scan report and completed output. The app is independently published and not yet digitally signed, so Windows may show an unfamiliar-app or unknown-publisher warning. Download only from this official page.",
-      detailsLabel: "View public-test notes and verify the ZIP checksum",
-      detailsUrl: "https://github.com/pilotlightapps/Pilot-Light-Apps/releases/tag/picture-pilot-sorter-v0.5.0-beta.7-public-test"
+      title: "Backup and unsigned-app notice",
+      text: "Picture Pilot Sorter 0.5.0 is available for Windows 10/11 (64-bit). Back up irreplaceable photos and begin with a copied or non-critical folder. Do not delete originals until you have independently checked the Scan report and completed output. The app is independently published and not yet digitally signed, so Windows may show an unfamiliar-app or unknown-publisher warning. Download only from this official page.",
+      detailsLabel: "View release notes and verify the ZIP checksum",
+      detailsUrl: "https://github.com/pilotlightapps/Pilot-Light-Apps/releases/tag/picture-pilot-sorter-v0.5.0"
     }
   },
   {
