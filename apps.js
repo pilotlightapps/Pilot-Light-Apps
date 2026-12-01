@@ -164,9 +164,9 @@ window.PILOT_LIGHT_APPS = [
       "Built-in safety guide, tutorial, and feedback shortcut"
     ],
     installSteps: [
-      "Download PicturePilotSorter-Windows-0.5.0.zip.",
-      "Choose Extract All.",
-      "Run Picture Pilot Sorter.exe once from the extracted folder. The first launch can take up to a minute while Windows scans and unpacks the portable app.",
+      "Open the Microsoft Store listing and choose the 7-day free trial or $1.99 USD one-time purchase.",
+      "Install Picture Pilot Sorter through Microsoft Store.",
+      "Open Picture Pilot Sorter from the Start menu and allow its first launch to finish.",
       "Follow the first-run guide, then choose a copied or non-critical photo folder to learn the workflow."
     ],
     goodToKnow: [
@@ -179,8 +179,8 @@ window.PILOT_LIGHT_APPS = [
       "Videos are detected, counted, and listed so folder totals reconcile, but this app remains photo-only.",
       "HEIC/HEIF support includes a bundled local decoder and does not require Microsoft's optional photo codecs. Damaged or unsupported variations are listed as unreadable and left untouched.",
       "Use the in-app Feedback button to report unexpected file counts, unreadable photos, duplicate mistakes, crashes, or incorrect output.",
-      "The download contains one portable application file; release records remain on the website.",
-      "The app is photo-only and is not digitally signed yet."
+      "Microsoft Store handles installation, updates, and licensing. The 7-day free trial is followed by a $1.99 USD one-time purchase, with no subscription.",
+      "Photo processing stays on your computer and does not require a Pilot Light Apps account."
     ],
     guides: [
       {
@@ -204,18 +204,26 @@ window.PILOT_LIGHT_APPS = [
         url: "sort-heic-photos-into-folders-windows.html"
       }
     ],
+    feedback: {
+      title: "Your feedback makes Picture Pilot better.",
+      intro: "Found a problem or have a suggestion? Email",
+      email: "support@pilotlightapps.com",
+      subject: "Picture Pilot feedback",
+      request: "with as clear a description as you can. Tell us what you were trying to do, what happened, and what you expected instead. Include the app version, Windows version, and steps to reproduce the issue if possible.",
+      privacy: "Screenshots are welcome when they help explain it. Please leave out private photos and personal information. You can also use the app's Feedback button. Thanks for helping us make Picture Pilot better!"
+    },
     image: "assets/picture-pilot-screenshot.jpg",
     imageWidth: 2946,
     imageHeight: 1907,
     imageAlt: "Picture Pilot Sorter window with folder controls, sorting passes, photo workspace, custom tags, Smart Groups, and verified folder building",
-    downloadLabel: "Download Picture Pilot Sorter",
-    shortDownloadLabel: "Download 0.5.0",
-    downloadUrl: "https://github.com/pilotlightapps/Pilot-Light-Apps/releases/download/picture-pilot-sorter-v0.5.0/PicturePilotSorter-Windows-0.5.0.zip",
+    storeUrl: "https://apps.microsoft.com/detail/9PDCPW31CW5G",
+    storeLabel: "Get it from Microsoft Store",
+    storeTerms: "Microsoft Store: 7-day free trial, then $1.99 USD once. No subscription.",
     downloadNotice: {
-      title: "Backup and unsigned-app notice",
-      text: "Picture Pilot Sorter 0.5.0 is available for Windows 10/11 (64-bit). Back up irreplaceable photos and begin with a copied or non-critical folder. Do not delete originals until you have independently checked the Scan report and completed output. The app is independently published and not yet digitally signed, so Windows may show an unfamiliar-app or unknown-publisher warning. Download only from this official page.",
-      detailsLabel: "View release notes and verify the ZIP checksum",
-      detailsUrl: "https://github.com/pilotlightapps/Pilot-Light-Apps/releases/tag/picture-pilot-sorter-v0.5.0"
+      title: "Install through Microsoft Store; keep your originals",
+      text: "Picture Pilot Sorter 0.5.0 is available for Windows 10/11 (64-bit) through Microsoft Store, with a 7-day free trial and $1.99 USD one-time purchase. Back up irreplaceable photos and begin with a copied or non-critical folder. Do not delete originals until you have independently checked the Scan report and completed output.",
+      detailsLabel: "Get installation help or send feedback",
+      detailsUrl: "https://pilotlightapps.com/support.html"
     }
   },
   {

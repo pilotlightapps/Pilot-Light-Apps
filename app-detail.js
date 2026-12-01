@@ -42,6 +42,10 @@
       <div class="detail-section-heading"><p class="eyebrow">Windows guides</p><h2>Start with the problem you are trying to solve.</h2></div>
       <div class="guide-grid">${guides.map((guide) => `<a class="guide-card" href="${escape(guide.url)}"><h3>${escape(guide.title)}</h3><p>${escape(guide.description)}</p><span>Read guide →</span></a>`).join("")}</div>
     </section>` : ""}
+    ${app.feedback ? `<section class="detail-section" id="feedback">
+      <div class="detail-section-heading"><p class="eyebrow">Help us improve</p><h2>${escape(app.feedback.title)}</h2></div>
+      <article class="detail-panel"><p>${escape(app.feedback.intro)} <a href="mailto:${escape(app.feedback.email)}?subject=${encodeURIComponent(app.feedback.subject)}">${escape(app.feedback.email)}</a> ${escape(app.feedback.request)}</p><p>${escape(app.feedback.privacy)}</p></article>
+    </section>` : ""}
     <section class="detail-cta">
       <div><p class="eyebrow">Version ${escape(app.version)}</p><h2>Ready to try ${escape(app.name)}?</h2>${terms}</div>
       <div class="detail-cta-actions">${buttons}</div>

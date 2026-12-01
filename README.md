@@ -6,15 +6,15 @@ A free static website designed for GitHub Pages. App cards are data-driven so th
 
 - Website: `https://pilotlightapps.com/`
 - Contact: `support@pilotlightapps.com`
-- Wallpaper Pilot 1.0.1: `https://github.com/pilotlightapps/Pilot-Light-Apps/releases/download/v1.0.1/Wallpaper-Pilot.exe`
+- Wallpaper Pilot 1.0.1: `https://apps.microsoft.com/detail/9NBKPH45G9RM` (7-day trial, then USD1.99 once)
 - Wallpaper Pilot on itch.io: `https://echoofhumanity50.itch.io/wallpaper-pilot`
 - Display / Audio Switcher 1.0.0: `https://github.com/pilotlightapps/Pilot-Light-Apps/releases/download/display-audio-switcher-v1.0.0/DisplayAudioSwitcher-Windows.zip`
 - Display / Audio Switcher on itch.io: `https://echoofhumanity50.itch.io/display-audio-switcher`
-- Picture Pilot Sorter 0.5.0-beta.7 public test: `https://github.com/pilotlightapps/Pilot-Light-Apps/releases/download/picture-pilot-sorter-v0.5.0-beta.7-public-test/PicturePilotSorter-Windows-0.5.0-beta.7.zip`
+- Picture Pilot Sorter 0.5.0: `https://apps.microsoft.com/detail/9PDCPW31CW5G` (7-day trial, then USD1.99 once)
 - Donate: `https://buymeacoffee.com/capto50z`
 - Wallpaper Pilot status: `Available`
 - Display / Audio Switcher status: `Available`
-- Picture Pilot Sorter status: `Public test — not final`
+- Picture Pilot Sorter status: `Available`
 - Video Pilot status: `Public test — not final`
 - Screenshot: `assets/wallpaper-pilot-screenshot.png`
 - Switcher screenshot: `assets/display-audio-switcher-screenshot.png`
@@ -26,9 +26,10 @@ for one app from silently changing another app's Download button. When an app is
 updated, publish its new release first, verify the uploaded asset, and then change
 only that app's URL in `apps.js`, then run `node scripts/build-product-pages.cjs`.
 
-GitHub remains the canonical direct-download and checksum source. Each app's
-itch.io page is a separate discovery and download option. Keep both links in the
-same app object so the homepage and dedicated page stay synchronized.
+Once an app is certified and publicly available in Microsoft Store, its website
+download uses Store only. Historical GitHub assets and itch pages remain preserved.
+Apps not yet live in Store keep their version-specific direct downloads. Keep the
+shared app data and generated product page synchronized.
 
 ## Add another app later
 
