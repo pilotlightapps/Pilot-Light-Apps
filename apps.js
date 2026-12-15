@@ -295,5 +295,66 @@ window.PILOT_LIGHT_APPS = [
       "detailsLabel": "View test notes, licenses and SHA-256 checksum",
       "detailsUrl": "https://github.com/pilotlightapps/Pilot-Light-Apps/releases/tag/video-pilot-v0.1.0-beta.8-public-test"
     }
+  },
+  {
+    "slug": "rgb-pilot",
+    "pageUrl": "rgb-pilot.html",
+    "name": "RGB Pilot",
+    "status": "Public beta",
+    "statusTone": "testing",
+    "platform": "Windows 10/11 x64",
+    "version": "0.1.0-beta.3",
+    "tagline": "Give your PC lights a bedtime.",
+    "description": "Set quiet hours for your PC lights. RGB Pilot runs in the Windows tray and turns compatible MSI Mystic Light LEDs off at night. In the morning it restores your saved effect.",
+    "homeHighlights": [
+      "Daily RGB schedule",
+      "Manual on and off",
+      "Free to test"
+    ],
+    "features": [
+      "Start with lights on at 9 AM and off at 8 PM, or choose your own hours.",
+      "Save your daytime effect from Mystic Light and restore it each morning.",
+      "Turn lights on or off until the next scheduled change. Select Automatic to return sooner.",
+      "Apply the current schedule at Windows sign-in and after waking from sleep.",
+      "Retry automatically if MSI takes a little longer to respond at startup.",
+      "Pause the schedule and keep your current lighting while you try a new effect."
+    ],
+    "installSteps": [
+      "In MSI Center, confirm that Mystic Light controls your LEDs and that Off darkens the areas you want to schedule.",
+      "Check the installer checksum in the release notes. Run setup from your Windows administrator account.",
+      "Updating from beta 2? Choose Exit in the tray menu, then select Update RGB Pilot in setup. Your schedule and saved effect carry over.",
+      "For a new installation, choose Use existing & install when setup finds a verified copy. Otherwise browse for the SDK ZIP or x64 DLL, or choose Get from MSI & install. Approve setup with the same Windows account.",
+      "Set a built-in daytime effect in Mystic Light. In RGB Pilot, choose your hours and select Save & enable.",
+      "Try Lights off, then Lights on. Confirm the LEDs change, select Automatic and enable Start when I sign in to Windows if desired.",
+      "Close the window to keep the schedule running. Choose Exit in the tray menu to stop the app."
+    ],
+    "goodToKnow": [
+      "Requires 64-bit Windows 10 or 11, .NET Framework 4.8, an administrator account and compatible MSI hardware. Keep MSI Center and Mystic Light installed.",
+      "Only lighting areas that the MSI software exposes with an Off effect can be scheduled. Live per-LED effects are outside this beta.",
+      "Lighting can come on during boot. The optional startup task runs after you sign in and MSI becomes available.",
+      "Avoid running a second RGB scheduler. Pause RGB Pilot before changing your daytime effect in Mystic Light.",
+      "To remove it, choose Exit in the tray, then uninstall RGB Pilot from Windows Settings. Your MSI software stays installed.",
+      "RGB Pilot is an independent Pilot Light Apps utility. MSI has not endorsed it."
+    ],
+    "guides": [
+      {
+        "title": "MSI Mystic Light downloads",
+        "description": "Find MSI Center and the Mystic Light SDK on the MSI website. Setup also accepts the original SDK 1.0.0.08 ZIP.",
+        "url": "https://www.msi.com/Landing/mystic-light-rgb-gaming-pc/download"
+      }
+    ],
+    "image": "assets/rgb-pilot-screenshot-beta3.png",
+    "imageWidth": 592,
+    "imageHeight": 652,
+    "imageAlt": "RGB Pilot preview showing the daily schedule, temporary lighting controls and Windows sign-in option",
+    "downloadLabel": "Download the free beta",
+    "shortDownloadLabel": "Download beta",
+    "downloadUrl": "https://github.com/pilotlightapps/Pilot-Light-Apps/releases/download/rgb-pilot-v0.1.0-beta.3-public-test/RGBPilot-Setup-0.1.0-beta.3-x64.exe",
+    "downloadNotice": {
+      "title": "Unsigned Windows beta for MSI Mystic Light",
+      "text": "This build requires administrator approval. Windows may show an unknown publisher warning. Verify the SHA-256 checksum before running it. Setup can reuse a verified local MSI library or download one directly from MSI. We are testing on more PCs. If something goes wrong, use the support page to tell us what you tried and what the lights did. Please hide personal details in screenshots.",
+      "detailsLabel": "Release notes and checksum",
+      "detailsUrl": "https://github.com/pilotlightapps/Pilot-Light-Apps/releases/tag/rgb-pilot-v0.1.0-beta.3-public-test"
+    }
   }
 ];
