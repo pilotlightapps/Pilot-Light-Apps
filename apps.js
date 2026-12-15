@@ -303,7 +303,7 @@ window.PILOT_LIGHT_APPS = [
     "status": "Public beta",
     "statusTone": "testing",
     "platform": "Windows 10/11 x64",
-    "version": "0.1.0-beta.3",
+    "version": "0.1.0-beta.4",
     "tagline": "Give your PC lights a bedtime.",
     "description": "Set quiet hours for your PC lights. RGB Pilot runs in the Windows tray and turns compatible MSI Mystic Light LEDs off at night. In the morning it restores your saved effect.",
     "homeHighlights": [
@@ -322,7 +322,7 @@ window.PILOT_LIGHT_APPS = [
     "installSteps": [
       "In MSI Center, confirm that Mystic Light controls your LEDs and that Off darkens the areas you want to schedule.",
       "Check the installer checksum in the release notes. Run setup from your Windows administrator account.",
-      "Updating from beta 2? Choose Exit in the tray menu, then select Update RGB Pilot in setup. Your schedule and saved effect carry over.",
+      "Updating from beta 2 or 3? Choose Exit in the tray menu, then select Update RGB Pilot in setup. Your schedule and saved effect carry over.",
       "For a new installation, choose Use existing & install when setup finds a verified copy. Otherwise browse for the SDK ZIP or x64 DLL, or choose Get from MSI & install. Approve setup with the same Windows account.",
       "Set a built-in daytime effect in Mystic Light. In RGB Pilot, choose your hours and select Save & enable.",
       "Try Lights off, then Lights on. Confirm the LEDs change, select Automatic and enable Start when I sign in to Windows if desired.",
@@ -343,18 +343,18 @@ window.PILOT_LIGHT_APPS = [
         "url": "https://www.msi.com/Landing/mystic-light-rgb-gaming-pc/download"
       }
     ],
-    "image": "assets/rgb-pilot-screenshot-beta3.png",
+    "image": "assets/rgb-pilot-screenshot-beta4.png",
     "imageWidth": 592,
-    "imageHeight": 652,
+    "imageHeight": 704,
     "imageAlt": "RGB Pilot preview showing the daily schedule, temporary lighting controls and Windows sign-in option",
     "downloadLabel": "Download the free beta",
     "shortDownloadLabel": "Download beta",
-    "downloadUrl": "https://github.com/pilotlightapps/Pilot-Light-Apps/releases/download/rgb-pilot-v0.1.0-beta.3-public-test/RGBPilot-Setup-0.1.0-beta.3-x64.exe",
+    "downloadUrl": "https://github.com/pilotlightapps/Pilot-Light-Apps/releases/download/rgb-pilot-v0.1.0-beta.4-public-test/RGBPilot-Setup-0.1.0-beta.4-x64.exe",
     "downloadNotice": {
       "title": "Unsigned Windows beta for MSI Mystic Light",
       "text": "This build requires administrator approval. Windows may show an unknown publisher warning. Verify the SHA-256 checksum before running it. Setup can reuse a verified local MSI library or download one directly from MSI. We are testing on more PCs. If something goes wrong, use the support page to tell us what you tried and what the lights did. Please hide personal details in screenshots.",
       "detailsLabel": "Release notes and checksum",
-      "detailsUrl": "https://github.com/pilotlightapps/Pilot-Light-Apps/releases/tag/rgb-pilot-v0.1.0-beta.3-public-test"
+      "detailsUrl": "https://github.com/pilotlightapps/Pilot-Light-Apps/releases/tag/rgb-pilot-v0.1.0-beta.4-public-test"
     }
   }
 ];
