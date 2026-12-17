@@ -77,8 +77,8 @@ window.PILOT_LIGHT_APPS = [
     name: "Display / Audio Switcher",
     status: "Available",
     statusTone: "stable",
-    platform: "Windows desktop",
-    version: "1.0.0",
+    platform: "Windows 10/11 (x64)",
+    version: "1.0.1",
     tagline: "One click changes the way Windows displays and plays sound.",
     description: "Save practical PC, TV, or dual-screen profiles and switch the Windows display action and playback output together from one window or the system tray.",
     homeHighlights: ["Display + sound profiles", "Window or tray switching", "Optional Voicemeeter launch"],
@@ -90,19 +90,19 @@ window.PILOT_LIGHT_APPS = [
       "Runs profiles from the settings window or system tray",
       "Optional Start with Windows",
       "Automatic Voicemeeter launch when its output is selected",
-      "Portable ZIP with the required app runtime included"
+      "Installation and updates through Microsoft Store"
     ],
     installSteps: [
-      "Download DisplayAudioSwitcher-Windows.zip.",
-      "Choose Extract All. Keep the complete DisplayAudioSwitcher folder together.",
-      "Open the extracted folder and run DisplayAudioSwitcher.exe.",
-      "Refresh devices, configure the profiles you want, and save. Enabled profiles then appear in the tray menu."
+      "Choose Free trial or buy the app in Microsoft Store. Install it and open Display / Audio Switcher from Start.",
+      "Connect your monitor or TV, then refresh the devices in the app.",
+      "Pick a display mode and a playback device for each profile. For example, pair Second screen only with your TV speakers.",
+      "Save your profiles. Run one from the window or the system tray to switch the screen and sound together."
     ],
     goodToKnow: [
-      "The app is unsigned, so Windows may show an unknown-publisher or reputation warning.",
-      "All four display actions stay visible because they are Windows commands; this lets a profile turn a connected but currently disabled screen back on.",
-      "Voicemeeter is optional and must be installed separately. The normal display and sound switching package is otherwise self-contained.",
-      "If Start with Windows is enabled, turn it off before permanently moving or deleting the extracted folder."
+      "Try all features free for 7 days. A one-time purchase costs $1.99 USD. Regional prices may vary. There is no subscription.",
+      "Profiles stay on your PC. The app changes the Windows display mode and playback output. It does not set monitor positions, resolutions, microphone inputs or per-app sound settings.",
+      "Voicemeeter is optional and must be installed separately. You can enable Start with Windows in the app.",
+      "The screenshot shows the portable edition. The Microsoft Store edition omits the donation button."
     ],
     guides: [
       {
@@ -125,16 +125,14 @@ window.PILOT_LIGHT_APPS = [
     imageWidth: 2240,
     imageHeight: 1520,
     imageAlt: "Display and Audio Switcher showing connected displays, audio outputs, and three saved switching profiles",
-    downloadLabel: "Download Display / Audio Switcher",
-    shortDownloadLabel: "Download 1.0.0",
-    downloadUrl: "https://github.com/pilotlightapps/Pilot-Light-Apps/releases/download/display-audio-switcher-v1.0.0/DisplayAudioSwitcher-Windows.zip",
-    itchLabel: "Get it on itch.io",
-    itchUrl: "https://echoofhumanity50.itch.io/display-audio-switcher",
+    storeUrl: "https://apps.microsoft.com/detail/9PFR9ZWS6C5Q",
+    storeLabel: "Get it from Microsoft Store",
+    storeTerms: "7-day free trial, then $1.99 USD once. No subscription.",
     downloadNotice: {
-      title: "Portable ZIP and unsigned-app notice",
-      text: "Extract the entire ZIP before running DisplayAudioSwitcher.exe and keep its folder together. This independently published app is not yet digitally signed, so Windows may show an unknown-publisher or reputation warning. Download only from this official page.",
-      detailsLabel: "View release details and verify the ZIP checksum",
-      detailsUrl: "https://github.com/pilotlightapps/Pilot-Light-Apps/releases/tag/display-audio-switcher-v1.0.0"
+      title: "Install through Microsoft Store",
+      text: "Microsoft Store handles installation, updates and licensing. You need a 64-bit Windows 10 or 11 PC with displays and audio devices that Windows can detect.",
+      detailsLabel: "Get installation help",
+      detailsUrl: "https://pilotlightapps.com/support.html"
     }
   },
   {
