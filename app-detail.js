@@ -29,7 +29,7 @@
       </div>
       <div class="detail-visual"><img src="${escape(app.image)}" alt="${escape(app.imageAlt)}"${dimensions}></div>
     </section>
-    <aside class="download-notice detail-notice"><h2>${escape(app.downloadNotice.title)}</h2><p>${escape(app.downloadNotice.text)}</p></aside>
+    <aside class="download-notice detail-notice"><h2>${escape(app.downloadNotice.title)}</h2><p>${app.downloadNotice.testerInvite ? escape(app.downloadNotice.text) + ' Visit the <a href="support.html">support page</a> or <a href="#feedback">see what to test and send feedback</a>.' : escape(app.downloadNotice.text)}</p></aside>
     <section class="detail-section">
       <div class="detail-section-heading"><p class="eyebrow">What it does</p><h2>Built around the useful part.</h2></div>
       ${list(app.features, "detail-feature-grid")}

@@ -341,6 +341,14 @@ window.PILOT_LIGHT_APPS = [
         "url": "https://www.msi.com/Landing/mystic-light-rgb-gaming-pc/download"
       }
     ],
+    "feedback": {
+      "title": "Does your MSI lighting follow the schedule?",
+      "intro": "We’re looking for testers with a 64-bit Windows 10 or 11 PC and working MSI Mystic Light. If you already have the beta, try a short off and on schedule while your PC is awake. Check whether the saved effect returns. Then try sleep and wake, or check after your next sign-in. Email",
+      "email": "support@pilotlightapps.com",
+      "subject": "RGB Pilot beta 4 test",
+      "request": "with your MSI model, Windows version, which lights you tried, the times you chose and what happened. Successful tests help us confirm which hardware works, too.",
+      "privacy": "For an issue, include the steps and a screenshot if useful. Hide personal information, serial numbers and private file paths. Restore your usual hours when you finish."
+    },
     "image": "assets/rgb-pilot-screenshot-beta4.png",
     "imageWidth": 592,
     "imageHeight": 704,
@@ -350,7 +358,8 @@ window.PILOT_LIGHT_APPS = [
     "downloadUrl": "https://github.com/pilotlightapps/Pilot-Light-Apps/releases/download/rgb-pilot-v0.1.0-beta.4-public-test/RGBPilot-Setup-0.1.0-beta.4-x64.exe",
     "downloadNotice": {
       "title": "Unsigned Windows beta for MSI Mystic Light",
-      "text": "This build requires administrator approval. Windows may show an unknown publisher warning. Verify the SHA-256 checksum before running it. Setup can reuse a verified local MSI library or download one directly from MSI. We are testing on more PCs. If something goes wrong, use the support page to tell us what you tried and what the lights did. Please hide personal details in screenshots.",
+      "testerInvite": true,
+      "text": "This build requires administrator approval. Windows may show an unknown publisher warning. Verify the SHA-256 checksum before running it. Setup can reuse a verified local MSI library or download one directly from MSI. Need help with setup?",
       "detailsLabel": "Release notes and checksum",
       "detailsUrl": "https://github.com/pilotlightapps/Pilot-Light-Apps/releases/tag/rgb-pilot-v0.1.0-beta.4-public-test"
     }
