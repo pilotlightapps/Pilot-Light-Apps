@@ -14,7 +14,7 @@ window.PILOT_LIGHT_APPS = [
     status: "Available",
     statusTone: "stable",
     platform: "Windows desktop",
-    version: "1.0.1",
+    version: "1.0.2",
     tagline: "A smarter way to rotate the wallpaper collection you already own.",
     description: "Wallpaper Pilot keeps large local wallpaper libraries moving without quickly repeating the same familiar images.",
     homeHighlights: ["Anti-repeat memory", "Folders + subfolders", "Local and private"],
@@ -37,7 +37,7 @@ window.PILOT_LIGHT_APPS = [
     goodToKnow: [
       "The Microsoft Store edition offers a 7-day free trial, then a $1.99 USD one-time purchase. There is no subscription.",
       "Wallpaper Pilot runs locally and does not upload your image library or require a Pilot Light Apps account. Microsoft Store handles the Store edition installation and license.",
-      "It asks Windows to apply one wallpaper; version 1.0.1 does not choose a different image or folder for each monitor.",
+      "It asks Windows to apply one wallpaper; version 1.0.2 does not choose a different image or folder for each monitor.",
       "Uninstall can preserve or remove Wallpaper Pilot's saved data and never deletes your original wallpaper files."
     ],
     guides: [
@@ -78,7 +78,7 @@ window.PILOT_LIGHT_APPS = [
     status: "Available",
     statusTone: "stable",
     platform: "Windows 10/11 (x64)",
-    version: "1.0.1",
+    version: "1.0.2",
     tagline: "One click changes the way Windows displays and plays sound.",
     description: "Save practical PC, TV, or dual-screen profiles and switch the Windows display action and playback output together from one window or the system tray.",
     homeHighlights: ["Display + sound profiles", "Window or tray switching", "Optional Voicemeeter launch"],
@@ -142,7 +142,7 @@ window.PILOT_LIGHT_APPS = [
     status: "Available",
     statusTone: "stable",
     platform: "Windows desktop",
-    version: "0.5.0",
+    version: "0.5.1",
     tagline: "Turn a large photo collection into useful, verified folders.",
     description: "Picture Pilot helps you review local photo collections, account for every physical file, inspect exact duplicates, create your own tags, revisit focused sorting passes, and build organized folders without changing the originals.",
     homeHighlights: ["Custom layered tags", "HEIC + common photos", "Full scan accounting"],
@@ -219,7 +219,7 @@ window.PILOT_LIGHT_APPS = [
     storeTerms: "Microsoft Store: 7-day free trial, then $1.99 USD once. No subscription.",
     downloadNotice: {
       title: "Install through Microsoft Store; keep your originals",
-      text: "Picture Pilot Sorter 0.5.0 is available for Windows 10/11 (64-bit) through Microsoft Store, with a 7-day free trial and $1.99 USD one-time purchase. Back up irreplaceable photos and begin with a copied or non-critical folder. Do not delete originals until you have independently checked the Scan report and completed output.",
+      text: "Picture Pilot Sorter 0.5.1 is available for Windows 10/11 (64-bit) through Microsoft Store, with a 7-day free trial and $1.99 USD one-time purchase. Back up irreplaceable photos and begin with a copied or non-critical folder. Do not delete originals until you have independently checked the Scan report and completed output.",
       detailsLabel: "Get installation help or send feedback",
       detailsUrl: "https://pilotlightapps.com/support.html"
     }
